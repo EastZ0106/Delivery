@@ -1,0 +1,50 @@
+{
+  "status": "stability_complete",
+  "abcd": {
+    "converged_rows": 1703,
+    "unconverged_rows": 7,
+    "max_abs_det_minus_one": 4.8849813083506888E-15,
+    "max_abs_half_trace_difference": 3.4265047249570912E-7,
+    "max_full_vs_half_step": 9.9998076485974252E-7,
+    "diff_step_pairs": [
+      [
+        0.000125,
+        1.25E-7
+      ],
+      [
+        0.00025,
+        2.5E-7
+      ],
+      [
+        0.0005,
+        5E-7
+      ],
+      [
+        0.001,
+        1E-6
+      ]
+    ]
+  },
+  "boundaries": [
+    {
+      "window_mode": "lossless",
+      "carrier": "sphere",
+      "boundary": "aperture",
+      "param_value": 0.011457192616537212,
+      "half_trace": 0.98820664534278646,
+      "min_aperture_margin_mm": -1.9950974206039973E-10,
+      "tightest_surface_id": 3,
+      "min_leg_mm": 3.0445327256422767
+    },
+    {
+      "window_mode": "lossy",
+      "carrier": "sphere",
+      "boundary": "aperture",
+      "param_value": 0.011427779980003834,
+      "half_trace": 0.988252441061386,
+      "min_aperture_margin_mm": -6.15317574670371E-10,
+      "tightest_surface_id": 3,
+      "min_leg_mm": 3.0445361435364631
+    }
+  ]
+}
